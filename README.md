@@ -529,9 +529,3 @@ The [routing and dead-code review](docs/reports/routing-and-dead-code-review-202
 | [Cost reductions](docs/reports/aws-cost-reductions-2026-11-15.md) | Verified cleanup actions, remaining idle storage costs and endpoint restoration |
 | [Runbook](services/inference/monitoring/RUNBOOK.md) | Alarm response and diagnostics |
 | [Historical test status](services/inference/monitoring/TEST_STATUS.md) | Earlier checks and gaps |
-
-Some older guides describe the original SQLite setup or earlier endpoint state. Use this README with the current source and schema when configuring this checkout.
-
-The starting model and SaaS follow [Andreas Trolle's tutorial](https://youtu.be/Myo5kizoSk0). Team work includes AWS deployment and compatibility fixes, monitoring and drift infrastructure, feedback, PostgreSQL integration, and ongoing silent-video improvements. Both source trees retain their original MIT license and copyright notices.
-
-[Model license](services/inference/LICENSE.MD) Â· [SaaS license](apps/app/LICENSE.MD)
